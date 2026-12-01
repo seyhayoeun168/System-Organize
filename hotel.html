@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Management Desk</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="cpp" href="main.cpp">
+</head>
+<body>
+
+    <div class="main-container">
+        <h2>Hotel Reception Desk</h2>
+        
+        <div class="form-card">
+            <h3>Update Room Status</h3>
+            <form action="update_room" method="POST">
+                <div class="field-group">
+                    <label>Room Number:</label>
+                    <input type="number" name="room_num" placeholder="e.g., 101" required>
+                </div>
+
+                <div class="field-group">
+                    <label>Guest Name:</label>
+                    <input type="text" name="guest_name" placeholder="Leave blank if checking out">
+                </div>
+
+                <div class="field-group">
+                    <label>Action Type:</label>
+                    <select name="action_type">
+                        <option value="checkin">Check-In</option>
+                        <option value="checkout">Check-Out</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Changes</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
